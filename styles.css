@@ -1,0 +1,48 @@
+
+
+.header {
+  display: flex;
+  flex-direction: column; /* stack items vertically */
+  align-items: center;    /* center horizontally */
+  background: #f1f1f1;
+  padding: 32px;
+}
+
+.title, .subtitle{
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+   text-align: center;
+}
+
+.grid-size {
+  margin-top: 16px;   /* spacing */
+  padding: 8px 12px;  /* make input larger */
+  font-size: 16px;    /* more readable */
+}
+
+.sketch-area{
+    height: 100vh;
+    padding: 32px;
+}
+
+.sketch-body {
+  display: grid;
+  grid-template-columns: repeat(var(--cols, 60), 1fr);
+  border: 1px solid #b4b4b4;
+  margin-left: 200px;
+  margin-right: 200px;
+}
+
+.grid-square {
+  aspect-ratio: 1 / 1;
+  box-sizing: border-box;
+  background-color: #eee;
+  border: 0.5px solid #ccc;
+  transition: background-color 0.2s ease;
+}
+
+.grid-square.hovered {
+    background-color: rgb(142, 210, 90);
+    transition: background-color 0.2s ease;
+}
+
